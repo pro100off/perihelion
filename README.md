@@ -2,7 +2,8 @@
 
 A free screener for **Meteora DLMM** and **DAMM v2** pools on Solana.
 
-Most LP screenersshow you what passes. Perihelion shows **why the others were rejected** — every rejected pool keeps its reason instead of collapsing into a yes/no.
+Most LP screeners show you what passes.
+Perihelion shows **why the others were rejected** — every rejected pool keeps its reason instead of collapsing into a yes/no.
 
 **Live:** https://perihelion.tradescout.trade/?utm_source=github&utm_medium=directory&utm_campaign=readme
 
@@ -13,7 +14,7 @@ Most LP screenersshow you what passes. Perihelion shows **why the others were re
 - Screens DLMM and DAMM v2 pools against **18 configurable controls** (thresholds and toggles) plus **8 hard checks**.
 - Keeps a **rejection reason** per pool: blacklist, quote asset, TVL/MCap anomaly, freeze authority, unverified clone, RugCheck score, active fee scheduler, wash volume.
 - **RWA earnings calendar** — distributions move price and can push an LP position out of range.
-- **Telegram alerts** for pools that newly pass your thresholds.
+- **Telegram alerts** — volume spikes, price leaving your range, TVL drain, a new top pool, RWA earnings reminders.
 - Built-in **Jupiter swap**, so checking a pool and acting on it are one flow.
 - No wallet needed to look. EN / UK interface.
 
@@ -53,4 +54,5 @@ Not financial advice. An LP position in a passing pool can still lose money to i
 
 ---
 
-© Perihelion. All rights reserved. Documentation may be quoted with attribution and a link.
+© 2025–2026 TradeScout. Perihelion is proprietary software. This repository contains documentation only; the screener source code is not open-source. Documentation may be quoted with attribution and a link.
+
