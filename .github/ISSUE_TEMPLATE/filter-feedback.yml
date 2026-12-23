@@ -1,0 +1,82 @@
+name: Filter feedback
+description: A filter rejects pools you would take, or lets through pools it shouldn't
+title: "[filter] "
+labels: ["filter-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thresholds get calibrated by disagreement. Name the control, the direction and a concrete pool — that is actionable.
+        Filter names must match the reference in `docs/FILTERS.md`.
+  - type: dropdown
+    id: control
+    attributes:
+      label: Which control?
+      description: Pick the closest one. Hard checks are listed too — but note they are not configurable.
+      options:
+        - Min TVL
+        - Min MCap
+        - Min holders
+        - Min pool age
+        - Fee/TVL 24h min
+        - Fee/TVL 24h max
+        - Vol/TVL min
+        - Vol/TVL max (wash)
+        - Bin step min
+        - Bin step max
+        - DAMM lock LP min
+        - Trend 4h/24h min
+        - Spike min
+        - Min Safety
+        - Verified only
+        - Freeze for RWA
+        - Block anti-sniper fee
+        - Hard check (blacklist / quote / tvlmcap / freeze / verified / rwa / rug / feesched)
+        - Other / not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Direction
+      options:
+        - Too strict — rejects pools I would take
+        - Too loose — lets through pools I would avoid
+        - Wrong value shown for a specific pool
+    validations:
+      required: true
+  - type: input
+    id: pool
+    attributes:
+      label: Pool address (or link)
+      description: The Meteora pool you are looking at. Paste the address, not a screenshot only.
+      placeholder: e.g. 9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin
+    validations:
+      required: true
+  - type: input
+    id: shown
+    attributes:
+      label: What the screener shows for it
+      description: The metric value and the rejection reason code, if visible.
+      placeholder: e.g. Vol/TVL 34.2, rejected with "wash volume"
+    validations:
+      required: false
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this pool is acceptable (or not)
+      description: Holder distribution, locked liquidity, issuer reputation, your position size and range. Context beats opinion.
+      placeholder: |
+        Position size ~$2k, range ±15% around spot, plan to hold 3-5 days.
+        Pool has 3.1k holders, top-10 hold 18%, LP locked 40% in DAMM v2.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I am not asking for a price prediction or a trading signal
+          required: true
+        - label: This report contains no private keys, seed phrases or personal data
+          required: true
