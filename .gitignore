@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.zip
+*.log
+node_modules/
+.env
+.env.*
+index.html
+*.js
+i18n/
+*.zip
+.env
+*wallet*.json
+config.json
