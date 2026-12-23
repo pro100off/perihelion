@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Screener
+    url: https://perihelion.tradescout.trade/?utm_source=github&utm_medium=directory&utm_campaign=issues_contact
+    about: Open the live screener — no wallet needed to look.
+  - name: Telegram (EN)
+    url: https://t.me/perihelion_lp
+    about: Short questions and pool discussions.
+  - name: Telegram (UA)
+    url: https://t.me/perihelion_ua
+    about: Те саме українською.
