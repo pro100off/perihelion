@@ -1,0 +1,51 @@
+name: Bug report
+description: Wrong data, a contradictory rejection reason, broken layout or a dead link
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Pool data (TVL, fees, volume, age)
+        - Rejection reason contradicts shown values
+        - RWA calendar
+        - Telegram alerts
+        - Swap flow
+        - Layout / mobile
+        - Link or attribution (UTM)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL where it happened
+      description: Full URL, including query parameters if the bug is about attribution.
+      placeholder: https://perihelion.tradescout.trade/?utm_source=...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected vs what happened
+      placeholder: |
+        Expected: pool with 3k holders passes Min holders = 1000.
+        Actual: rejected with "holders", value shown 0.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser / device
+      placeholder: e.g. Chrome 131 on Android 14
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: This report contains no private keys, seed phrases or personal data
+          required: true
